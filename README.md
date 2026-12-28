@@ -6,9 +6,11 @@
 
 ## What it does
 
-- Shows any model in 3D, with its textures, skeleton, attachment points, and the animations, sounds and effects linked to it.
+- Shows any model in 3D, with its textures, skeleton, collision, and the animations, sounds and effects linked to it.
+- Shows what the game can attach to a weapon, such as its magazine, scopes and suppressor.
+- Compares your own model with the original, side by side or laid over each other, before you install it.
 - Exports props, weapons and characters as `.fbx` for Maya or `.glb` for Blender.
-- Puts your own props and weapons into the game, with your own textures.
+- Puts your own props and weapons into the game, with your own textures, and animations you changed.
 - Keeps the original game files, and restores them with one button.
 
 | | Vegas 2 | Vegas 1 |
@@ -16,6 +18,7 @@
 | Export props, weapons and characters | Yes | Yes, but weapons and characters are nearly untested |
 | Replace a weapon | Yes, seen working in the game | Tested on game files only |
 | Replace a prop | Tested on game files only | Tested on game files only |
+| Replace an animation | Tested on game files only | Tested on game files only |
 | Replace characters, or models inside a map | No | No |
 
 You need your own copy of the game. No game files are included here.
@@ -29,13 +32,13 @@ The app updates itself. It looks for a new version when you open it, and switche
 
 ## Replace a model
 
-1. **Choose the game.** The app finds Steam installs. For others, use Choose game folder and pick the folder that contains `KellerGame`.
-2. **Export.** Find a model with the search box, set Format to FBX or GLB, and choose Export.
+1. **Choose the game.** The app finds Steam installs. For others, choose the folder that contains `KellerGame`.
+2. **Export.** Find a model with the search box, set Format to FBX or GLB in the Export tab, and choose Export model.
 3. **Edit it, or make your own** with the same position, size and direction as the original.
    - For your own textures, give the material a **new name** and connect your images to it: colour, and if you have them, normal, specular and glow.
    - To keep the game's textures, keep the original material and its name.
 4. **Save it** from [Maya](#save-from-maya) or [Blender](#save-from-blender).
-5. **Install it.** Select the game model, choose Replace selected model, and pick your file. Close the game, then choose Install in game.
+5. **Install it.** Open the Install tab, select the game model, and drop your file on the window. Choose Compare to see it beside the original. Close the game, then choose Install in game.
 
 Everything you want in the game must be in the app's list, because each install starts from the original files.
 
@@ -76,7 +79,7 @@ Every part must follow a bone of the original weapon, so keep the bones and thei
 
 ## If something goes wrong
 
-The box at the bottom right of the app shows the details. If a model can't be used, nothing in the game is changed.
+Choose Show details at the bottom right of the app. If a model can't be used, nothing in the game is changed.
 
 | Problem | What to do |
 | --- | --- |
@@ -86,7 +89,7 @@ The box at the bottom right of the app shows the details. If a model can't be us
 | The app can't write to its own folder | Move it to a folder of your own, such as Documents |
 | The game crashes with your weapon | Update the app, install the weapon again, or restore the original game |
 
-To report a problem, [open an issue](https://github.com/GHCANX/Rainbow-Six-Vegas-Modding-Tools/issues) with the text from that box. Remove anything personal, such as your user name in a folder path. Don't attach game files.
+To report a problem, [open an issue](https://github.com/GHCANX/Rainbow-Six-Vegas-Modding-Tools/issues) with the text you see there. Remove anything personal, such as your user name in a folder path. Don't attach game files.
 
 ## About
 
